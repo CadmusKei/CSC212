@@ -448,7 +448,7 @@ Computers are made of digital logic units. These get smaller with each generatio
 
 The started off wit just vacuum tubes which were power hungry and were large
 
-Then came transistors, it was invented in 1947. it was probably the most important invention of the 21st century. They are much smaller than vacuum tubes. They are discrete and so are tedious to make a crap ton. 
+Then came transistors, it was invented in 1947. it was probably the most important invention of the 20th century. They are much smaller than vacuum tubes. They are discrete and so are tedious to make a crap ton. 
 
 #### Moores law
 
@@ -647,7 +647,7 @@ $\lambda$ = Speed of arrival
 
 $W$ = wait time of execution
 
-$L = WQ$
+$L = \lambda Q$
 
 ---
 
